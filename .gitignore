@@ -1,0 +1,16 @@
+.env
+.env.*
+
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
+
+*.log
+*.tmp
+
+*.db
+*.sqlite3
+
+a7-notification.json
